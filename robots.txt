@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/tradeb2b-b2b-marketplace-software-with-lead-generation-php-script/sitemap.xml
